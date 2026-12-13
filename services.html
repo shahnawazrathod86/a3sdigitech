@@ -21,39 +21,42 @@
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preload" href="fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/space-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css?v=4">
-<script defer src="script.js?v=2"></script>
+<script>document.documentElement.className+=' js'</script>
+<link rel="stylesheet" href="style.css?v=5">
+<script defer src="script.js?v=3"></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header><div class="wrap">
-<a class="logo" href="index.html" aria-label="A3S DIGITECH home"><img src="logo-mark.png" alt="" width="55" height="38"><span>A3S <span class="d">DIGITECH</span></span></a>
+<a class="logo" href="index.html" aria-label="A3S DIGITECH home"><img src="logo-mark.png" alt="" width="49" height="34"><span>A3S <span class="d">DIGITECH</span></span></a>
 <button class="menu-btn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
-<nav id="nav"><a href="index.html">Home</a><a href="about.html">About</a><a href="services.html" class=on aria-current=page>Services</a><a href="apps.html">Apps</a><a class="cta" href="contact.html">Contact</a></nav>
+<nav id="nav"><a href="index.html">Home</a><a href="apps.html">Apps</a><a href="services.html" class="on" aria-current="page">Services</a><a href="about.html">About</a><a class="cta" href="contact.html">Contact</a></nav>
 </div></header>
 <main id="main">
 <div class="hero small"><div class="wrap"><h1>Our services</h1><p>Mobile apps, websites and custom software, from idea to launch and beyond.</p></div></div>
-
 <section><div class="wrap">
-<div class="bento"><div class="card b4 feat"><div><div class="icon"><svg class="ic" aria-hidden="true"><use href="icons.svg#phone"/></svg></div><h3>Mobile app development</h3><p>Android and iOS apps built with Flutter, with a focus on clean design, privacy and everyday reliability. We take apps from idea to Play Store release.</p></div><svg class="art" viewBox="0 0 150 200" aria-hidden="true"><defs><linearGradient id="pg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2ee6f5"/><stop offset="1" stop-color="#8b6cff"/></linearGradient></defs><rect x="25" y="6" width="100" height="188" rx="20" fill="#0a1630" stroke="url(#pg)" stroke-width="2"/><rect x="58" y="14" width="34" height="6" rx="3" fill="#1a2c52"/><rect x="38" y="34" width="74" height="40" rx="10" fill="url(#pg)" opacity=".85"/><rect x="38" y="84" width="74" height="12" rx="6" fill="#16294d"/><rect x="38" y="104" width="52" height="12" rx="6" fill="#16294d"/><circle cx="47" cy="140" r="9" fill="#16294d"/><rect x="62" y="134" width="50" height="12" rx="6" fill="#16294d"/><circle cx="47" cy="168" r="9" fill="#16294d"/><rect x="62" y="162" width="38" height="12" rx="6" fill="#16294d"/></svg></div><div class="card b2"><div class="icon"><svg class="ic" aria-hidden="true"><use href="icons.svg#globe"/></svg></div><h3>Website development</h3><p>Fast, responsive business websites and web apps that look right on any screen, with hosting and domain setup.</p></div><div class="card b2"><div class="icon"><svg class="ic" aria-hidden="true"><use href="icons.svg#code"/></svg></div><h3>Custom software</h3><p>Tools, dashboards and back-office systems tailored to how your team actually works, from small utilities to full workflows.</p></div><div class="card b2"><div class="icon"><svg class="ic" aria-hidden="true"><use href="icons.svg#shield"/></svg></div><h3>Privacy and compliance</h3><p>Apps designed for India's DPDP Act 2023 and Google Play policies, with clear privacy policies and data-safety disclosures.</p></div><div class="card b2"><div class="icon"><svg class="ic" aria-hidden="true"><use href="icons.svg#chat"/></svg></div><h3>Indian language apps</h3><p>Interfaces in Hindi, Gujarati, Marathi, Tamil, Telugu and English, so your users can work in the language they know.</p></div><div class="card b6 wide"><div class="icon"><svg class="ic" aria-hidden="true"><use href="icons.svg#lifebuoy"/></svg></div><div><h3>Support and upkeep</h3><p>Fixes, updates and store releases after launch, so your product keeps working.</p></div></div></div>
+<div class="grid3"><div class="card svc rv"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M10.5 18.5h3"/></svg></div><h3>Mobile apps</h3><p>Android and iOS apps built with Flutter, from first idea to Play Store release, with privacy policies and store listings done right.</p></div><div class="card svc rv"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.5c2.6 2.8 3.8 6 3.8 9.5s-1.2 6.7-3.8 9.5c-2.6-2.8-3.8-6-3.8-9.5S9.4 5.3 12 2.5z"/></svg></div><h3>Websites and web apps</h3><p>Fast, responsive business websites and web apps that look right on any screen, with domain and hosting set up for you.</p></div><div class="card svc rv"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M13.5 4l-3 16"/></svg></div><h3>Custom software</h3><p>Tools, dashboards and back-office systems shaped around how your team actually works, plus support after launch.</p></div></div>
 </div></section>
-<section class="alt"><div class="wrap">
-<h2>How a project runs</h2>
-<p class="lead">Simple steps, with a working build you can try at every stage.</p>
-<div class="steps"><div class="step"><h3>Understand</h3><p>We talk through what you need, who will use it and what success looks like.</p></div><div class="step"><h3>Design</h3><p>Screens and flows you can review before any heavy building starts.</p></div><div class="step"><h3>Build and test</h3><p>Regular test builds on real devices, with fixes as we go.</p></div><div class="step"><h3>Launch and support</h3><p>Play Store or web release, privacy policy and store listing, then updates after launch.</p></div></div>
+<section style="padding-top:0"><div class="wrap">
+<div class="sec-head"><p class="eyebrow">Process</p><h2>How a project runs</h2><p>Simple steps, with a working build you can try at every stage.</p></div>
+<div class="steps"><div class="step rv"><h3>Understand</h3><p>We talk through what you need, who will use it and what success looks like.</p></div><div class="step rv"><h3>Design</h3><p>Screens and flows you can review before any heavy building starts.</p></div><div class="step rv"><h3>Build and test</h3><p>Regular test builds on real devices, with fixes as we go.</p></div><div class="step rv"><h3>Launch and support</h3><p>Play Store or web release, then updates and fixes after launch.</p></div></div>
 </div></section>
-<section><div class="wrap">
-<h2>Technology</h2>
-<p class="lead">Flutter and Dart for Android and iOS, HTML, CSS, JavaScript and React for the web, Python and FastAPI for back-end services, Supabase and PostgreSQL for cloud data, and on-device storage for offline apps.</p>
-<a class="btn solid" href="contact.html">Start a project</a>
+<section style="padding-top:0"><div class="wrap split">
+<div class="rv"><p class="eyebrow">Technology</p><h2 style="margin:0 0 12px">Tools we use</h2><p class="lead">Flutter and Dart for Android and iOS, modern web technology for websites, Python for back-end services, and on-device storage for offline apps.</p></div>
+<div class="rv"><p class="eyebrow">Compliance</p><h2 style="margin:0 0 12px">Privacy built in</h2><p class="lead">Apps designed for India's DPDP Act 2023 and Google Play policies, with clear privacy policies and data-safety disclosures.</p></div>
 </div></section>
+<section class="tight"><div class="wrap"><div class="cta-band rv">
+<h2>Have an idea for an app or website?</h2>
+<p>Tell us what you need. For project enquiries, app support or privacy questions, write to <a href="mailto:support@a3sdigitech.com">support@a3sdigitech.com</a>.</p>
+<a class="btn" href="contact.html">Start a conversation</a><a class="btn ghost" href="apps.html">Explore our apps</a>
+</div></div></section>
 </main>
 <footer><div class="wrap">
 <div class="cols">
-<div><a class="brand" href="index.html"><img src="logo-mark.png" alt="" width="61" height="42"><span>A3S <span class="d">DIGITECH</span></span></a>Software, websites and mobile apps, built in India.<br>Ahmedabad, Gujarat, India<br><a href="mailto:support@a3sdigitech.com" style="display:inline">support@a3sdigitech.com</a></div>
-<div><h4>Company</h4><a href="about.html">About us</a><a href="services.html">Services</a><a href="apps.html">Our apps</a><a href="contact.html">Contact</a></div>
+<div><a class="brand" href="index.html"><img src="logo-mark.png" alt="" width="43" height="30"><span>A3S <span class="d">DIGITECH</span></span></a>Software, websites and mobile apps, built in India.<br>Registered micro enterprise, Ahmedabad, Gujarat, India<br><a href="mailto:support@a3sdigitech.com" style="display:inline">support@a3sdigitech.com</a></div>
+<div><h4>Company</h4><a href="apps.html">Our apps</a><a href="services.html">Services</a><a href="about.html">About us</a><a href="contact.html">Contact</a></div>
+<div><h4>App policies</h4><a href="aarogyabestie-privacy.html">Aarogya Bestie</a><a href="lumelo-privacy.html">Lumelo</a><a href="paisaset-privacy.html">PaisaSet</a><a href="dutybook-privacy.html">DutyBook</a><a href="deen4all-privacy.html">Deen4All</a></div>
 <div><h4>Legal</h4><a href="privacy.html">Privacy policy</a><a href="terms.html">Terms of use</a></div>
-<div><h4>App privacy policies</h4><a href="aarogyabestie-privacy.html">Aarogya Bestie</a><a href="lumelo-privacy.html">Lumelo</a><a href="paisaset-privacy.html">PaisaSet</a><a href="dutybook-privacy.html">DutyBook</a><a href="deen4all-privacy.html">Deen4All</a></div>
 </div>
 <div class="bottom">&copy; 2026 A3S DIGITECH. All rights reserved.</div>
 </div></footer>
