@@ -88,9 +88,10 @@ section.tight{padding:56px 0}
 .showcase .i2{right:4%;top:6%}
 .showcase .i3{left:2%;bottom:14%}
 .showcase .i4{right:8%;bottom:6%}
+.showcase .i5{left:40%;bottom:-4%;width:19%}
 @media (prefers-reduced-motion:no-preference){
   .showcase .ic{animation:float 6s ease-in-out infinite}
-  .showcase .i2{animation-delay:-1.5s}.showcase .i3{animation-delay:-3s}.showcase .i4{animation-delay:-4.5s}
+  .showcase .i2{animation-delay:-1.5s}.showcase .i3{animation-delay:-3s}.showcase .i4{animation-delay:-4.5s}.showcase .i5{animation-delay:-2.2s}
   @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
 }
 
@@ -116,6 +117,7 @@ section.tight{padding:56px 0}
 /* apps */
 .apps{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
 .app{display:flex;gap:20px;align-items:flex-start}
+.apps>.app:last-child:nth-child(odd){grid-column:1/-1}
 .app .appicon{flex:none;width:76px;height:76px;border-radius:20px;box-shadow:0 14px 30px -12px rgba(0,0,0,.8),0 0 0 1px rgba(255,255,255,.08)}
 .app .body{flex:1;min-width:0}
 .app h3{margin:0 0 2px;font-size:21px}
