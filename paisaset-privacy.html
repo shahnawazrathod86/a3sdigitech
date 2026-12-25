@@ -34,7 +34,7 @@
 <main id="main">
 
 <section><div class="wrap doc"><h1 id="privacy-policy-for-paisaset">PaisaSet Privacy Policy</h1>
-<p><strong>Last updated:</strong> 9 November 2026<br />
+<p><strong>Last updated:</strong> 26 December 2026<br />
 <strong>App:</strong> PaisaSet (Ghar Ka Budget), Android, package <code>com.a3sdigitech.ghar_ka_budget</code><br />
 <strong>Publisher and data controller:</strong> A3S DIGITECH<br />
 <strong>Contact:</strong> <a href="mailto:support@a3sdigitech.com">support@a3sdigitech.com</a></p>
@@ -59,7 +59,7 @@
 <tbody>
 <tr><td>Internet and network state</td><td>Only to load and measure Google AdMob ads and the Google consent form. Your records are never sent over the internet by PaisaSet.</td></tr>
 <tr><td>Advertising ID</td><td>Used by Google AdMob for ads (section 5). You can reset or delete it in Android Settings.</td></tr>
-<tr><td>Notifications (optional)</td><td>Daily local reminders for unpaid recurring bills. The notification says only that a bill is due, with no amounts or names. You can switch it off any time.</td></tr>
+<tr><td>Notifications (optional)</td><td>Daily local reminders for unpaid recurring bills. The notification says only that a bill is due, with no amounts or names. From version 1.1.0, reminders can also come before and after the due date, and show the bill name only if you turn that on; they still never show amounts or notes. You can switch reminders off any time.</td></tr>
 <tr><td>Run at start-up</td><td>Re-schedules those local reminders after the phone restarts.</td></tr>
 <tr><td>Biometric / screen lock (optional)</td><td>Used only when you turn on App Lock. Android checks your fingerprint, face or PIN; the app never receives your biometric data or PIN.</td></tr>
 </tbody>
@@ -68,6 +68,10 @@
 <h2 id="4-exports-backup-and-sharing">4. Exports, backups and sharing</h2>
 <p>You can save a monthly PDF statement, a CSV spreadsheet and a JSON backup, and restore from a backup file. These files are created on your phone and saved or shared only where you choose (for example Files, email, WhatsApp or a printer). Once a file leaves the app, the app or service you chose handles it under its own policy. Backup files are plain, readable text with a checksum that detects accidental damage; they are not encrypted, so store them carefully. Spreadsheet cells are protected against formula injection. Before one of these actions the app may show a full-screen advertisement (section 5).</p>
 
+<h2 id="4a-recurring-bills">4A. Recurring bills (from version 1.1.0)</h2>
+<p><strong>Bill details.</strong> You may save a consumer or policy number and a payment website with a bill. Both are optional, are stored only on your phone, and are included in your JSON backup file, which is not encrypted (section 4). Never enter card numbers, CVV, PIN or passwords.</p>
+<p><strong>Paying a bill.</strong> The Pay button only opens the biller&rsquo;s website (your saved link, or licindia.in for an LIC bill) or a UPI app you pick, and copies the consumer or policy number to your phone&rsquo;s clipboard for you to paste. To list UPI apps, PaisaSet checks whether Google Pay, PhonePe, Paytm or BHIM is installed; this check stays on your phone. PaisaSet passes no amount or payee to the UPI app, does not take or move money, and records a bill as paid only when you mark it. The website or UPI app handles what you do there under its own policy.</p>
+<p><strong>Reminders.</strong> If you turn them on, reminders can come before and after a bill is due. Bill names are shown only if you also turn that on; amounts and notes are never shown.</p>
 <h2 id="5-advertising">5. Advertising (Google AdMob)</h2>
 <p>PaisaSet is free and shows ads served by Google AdMob (Google Mobile Ads SDK): a banner at the bottom of the Home and Insights screens, and, before you export, back up or restore, a full-screen ad that may be a video, shown at most twice per app session. Ads never appear in the entry forms, on the Transactions or Settings screens, or on the lock screen.</p>
 <p>To select, show and measure ads and to prevent fraud, Google can collect and process your device&rsquo;s advertising ID, IP address (from which an approximate location is derived), device and app information (model, operating system version, language), diagnostics and how you interact with ads. This is handled by Google under <a href="https://policies.google.com/privacy">Google&rsquo;s Privacy Policy</a> and Google&rsquo;s advertising policies. We do not receive this data.</p>
@@ -80,6 +84,7 @@
 <tbody>
 <tr><td>Google AdMob (Google Mobile Ads SDK, Google User Messaging Platform)</td><td>Advertising ID, IP address and approximate location, device information, diagnostics, ad interactions, your consent choice</td><td>Serve and measure ads; show the consent form where required</td></tr>
 <tr><td>Apps you choose when you export or share</td><td>Only the file you chose to share</td><td>Save or send your statement, spreadsheet or backup; handled by that app under its own policy</td></tr>
+<tr><td>A biller&rsquo;s website or your UPI app, when you tap Pay (from version 1.1.0)</td><td>The request to open it, and whatever you type or paste there. PaisaSet sends no amount or payee</td><td>So you can pay the bill yourself; handled under its own policy</td></tr>
 <tr><td>Your email app (Contact support)</td><td>The message you write</td><td>Reach us; opens your own email app, nothing is sent automatically</td></tr>
 </tbody>
 </table>
