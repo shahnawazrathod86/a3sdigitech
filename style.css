@@ -89,9 +89,10 @@ section.tight{padding:56px 0}
 .showcase .i3{left:2%;bottom:14%}
 .showcase .i4{right:8%;bottom:6%}
 .showcase .i5{left:40%;bottom:-4%;width:19%}
+.showcase .i6{left:41%;top:-6%;width:18%}
 @media (prefers-reduced-motion:no-preference){
   .showcase .ic{animation:float 6s ease-in-out infinite}
-  .showcase .i2{animation-delay:-1.5s}.showcase .i3{animation-delay:-3s}.showcase .i4{animation-delay:-4.5s}.showcase .i5{animation-delay:-2.2s}
+  .showcase .i2{animation-delay:-1.5s}.showcase .i3{animation-delay:-3s}.showcase .i4{animation-delay:-4.5s}.showcase .i5{animation-delay:-2.2s}.showcase .i6{animation-delay:-3.7s}
   @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
 }
 
